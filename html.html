@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Learning Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f4f6f8; color: #222; }
+    h1 { text-align: center; }
+    h2 { margin-top: 30px; }
+    .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    figure { margin: 0; }
+    figcaption { margin-top: 6px; font-size: 14px; }
+    figcaption a { color: #c00; text-decoration: none; font-weight: bold; }
+    iframe { width: 100%; border: 0; border-radius: 8px; }
+    .videos iframe { aspect-ratio: 16 / 9; }
+    .map iframe { height: 400px; }
+  </style>
+</head>
+<body>
+
+  <h1>My Learning Portal</h1>
+
+  <h2>Video Lessons</h2>
+  <div class="videos">
+
+    <figure>
+      <iframe src="https://www.youtube.com/embed/a_iQb1lnAEQ"
+              title="Learn HTML and CSS - Full Course"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+      <figcaption>HTML &amp; CSS Full Course –
+        <a href="https://www.youtube.com/watch?v=a_iQb1lnAEQ" target="_blank">Watch on YouTube</a></figcaption>
+    </figure>
+
+    <figure>
+      <iframe src="https://www.youtube.com/embed/zJSY8tbf_ys"
+              title="Frontend Web Development Bootcamp"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+      <figcaption>Frontend Web Development Bootcamp –
+        <a href="https://www.youtube.com/watch?v=zJSY8tbf_ys" target="_blank">Watch on YouTube</a></figcaption>
+    </figure>
+
+    <figure>
+      <iframe src="https://www.youtube.com/embed/BiA08jfr4RU"
+              title="Build 19 Web Dev Projects"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+      <figcaption>19 Web Dev Projects (HTML, CSS, JS) –
+        <a href="https://www.youtube.com/watch?v=BiA08jfr4RU" target="_blank">Watch on YouTube</a></figcaption>
+    </figure>
+
+    <figure>
+      <iframe src="https://www.youtube.com/embed/x7u2c0DhWEU"
+              title="Think Like the JavaScript Engine"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+      <figcaption>Think Like the JavaScript Engine –
+        <a href="https://www.youtube.com/watch?v=x7u2c0DhWEU" target="_blank">Watch on YouTube</a></figcaption>
+    </figure>
+
+    <figure>
+      <iframe src="https://www.youtube.com/embed/7l6bXLAKyEI"
+              title="Claude Code Full Course"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+      <figcaption>Claude Code Full Course –
+        <a href="https://www.youtube.com/watch?v=7l6bXLAKyEI" target="_blank">Watch on YouTube</a></figcaption>
+    </figure>
+
+  </div>
+
+  <h2>Find Us</h2>
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps?q=Hyderabad&output=embed"
+      title="Google Map"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen></iframe>
+  </div>
+
+</body>
+</html>
